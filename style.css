@@ -1,0 +1,123 @@
+/*==============GLOBAL============= */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fdf0f5;
+    /*fond tres clair rose */
+    color: 333;
+}
+
+/*===============HEADER============== */
+header {
+    background-color: #e75480;
+    /* rose principal */
+    color: white;
+    text-align: center;
+    padding: 25px 20px;
+    box-shadow: #0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+header h2 {
+    margin: 5px 0 0 0;
+    font-size: 18px;
+    font-weight: normal;
+}
+
+/*================FORMULAIRE============== */
+main {
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+.formulaire {
+    background-color: white;
+    padding: 40px;
+    width: 600px;
+    border-radius: 20px;
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.15);
+}
+
+.formulaire h3 {
+    margin-top: 30px;
+    color: #e75480;
+    /*titres des sections en rose */
+    border-bottom: 2px solid #e75480;
+    padding-bottom: 5px;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+textarea {
+    resize: vertical;
+}
+
+/*=====================BOUTON=================== */
+boutton {
+    margin-top: 25px;
+    width: 100%;
+    padding: 15px;
+    background-color: #e75480;
+    /*bouton rose */
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+
+}
+
+button:hover {
+    background-color: #c2436a;
+    /* rose fonce au survol */
+}
+
+/* ==========================REPONSIVE======================= */
+@media SCREEN and(max-width: 700px) {
+    .formulaire {
+        width: 100%;
+        padding: 20px;
+        border-radius: 15px;
+
+    }
+
+    header h1 {
+        font-size: 26px;
+    }
+
+    header h2 {
+        font-size: 16px;
+    }
+}
+
+/* =================== INPUT FOCUS ================================ */
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #e75480;
+    outline: none;
+    box-shadow: 0 0 5px rgba(231, 84, 128, 0.5);
+}

@@ -1,0 +1,175 @@
+<!DOCTYPE HTML>
+<html language="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FICHE DE PRE-INSCRIPTION</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>UNIVERSITE DE YAOUNDE I</h1>
+        <h2>FICHE DE PRE-INSCRIPTION</h2>
+    </header>
+
+    <main>
+        <form class="formulaire" action="https://formspree.io/f/xqarobnb" method="POST">
+            enctype="multipart/form-data">
+
+            <!--INFORMATIONS PERSONNELLES-->
+            <h3>information personnelles</h3>
+
+            <label>NOM :</label>
+            <input type="text" name="nom" required>
+
+            <label>prenom :</label>
+            <input type="text" name="prenom" required>
+
+            <label>sexe :</label>
+            <select name="sexe" required>
+                <option value="">-- choisir --</option>
+                <option>Feminin</option>
+                <option>Masculin</option>
+            </select>
+
+            <label>Date de naissance :</label>
+            <input type="date" name="date_naissance" required>
+
+            <label>Annee de naissance :</label>
+            <input type="number" name="annee_naissance" min="1980" max="2025" required>
+
+            <label>lieu de naissance :</label>
+            <input type="text" name="lieu_naissance" required>
+
+            <label>Nationalite :</label>
+            <input type="text" name="nationalite" required>
+
+            <label>Region d'origine :</label>
+            <input type="text" name="region" required>
+
+            <label>Departement :</label>
+            <input type="text" name="Departement" required>
+
+            <label>Adresse complete :</label>
+            <input type="text" name="Adresse" placeholder="6xx xxx xxx" required>
+
+            <label>Adress email :</label>
+            <input type="email" name="email" placeholder="exemple@gmail.com" required>
+
+            <label>Numero de telephone :</label>
+            <input type="tel" name="telephone" placeholder="6xx xxx xxx" required>
+
+            <label>Numero de CIN ou matricule (si disponible) :</label>
+            <input type="text" name="cni">
+
+            <label>photo (facultatif) :</label>
+            <input type="file" name="photo">
+
+            <!--INFORMATIONS FAMILIALES-->
+            <h3>informations familiales</h3>
+
+            <label>nom du pere :</label>
+            <input type="text" name="nom_pere">
+
+            <label>profession du pere :></label>
+            <input type="text" name="profession_pere">
+
+            <label>Nom de la mere :</label>
+            <input type="text" name="nom_mere">
+
+            <label>profession de la mere :</label>
+            <input type="text" name="profession_mere">
+
+            <label>personne a contacter en cas d'urgence :</label>
+            <input type="text" name="urgence_nom">
+
+            <label>Numero de la personne a contacter :</label>
+            <input type="tel" name="urgence_tel">
+
+            <!--INFORMATIONS ACADEMIQUES-->
+            <h3>Informations ACADEMIQUES</h3>
+
+            <label>Niveau d'_etudes actuel :</label>
+            <input type="text" name="niveau_etudes" placeholder="Terminale,Bac+1,ect." required>
+
+            <label>Etablissement d'origine :</label>
+            <input type="text" name="etablissement" required>
+
+            <label>Serie du baccalaureat :</label>
+            <input type="text" name="serie_bac" required>
+
+            <label>Annee d'obtention :</label>
+            <input type="number" name="annee_bac" min="1990" max="2025" required>
+
+            <!--CHOIX DE FILIERES-->
+            <h3>choix de filieres</h3>
+
+            <label for="filiere">Filiere souhaitee :</label>
+            <select id="filiere" name="filiere" required>
+                <option value="">--selectionner--</option>
+                <option value="Microbiologie">MicroBiologie</option>
+                <option value="Informatique">Informatique</option>
+                <option value="Genie civil">Genie civil</option>
+                <option value="Mathematique">Mathematique</option>
+                <option value="physique">physique</option>
+                <option value="chimie">chimie</option>
+                <option value="science boimedicales">science biomedicales</option>
+
+
+            </select>
+
+            <h3>choix de filiere (par ordre de priorite)</h3>
+
+            <label>Priorite 1 :</label>
+            <select name="filiere1" required>
+                <option value="">--choisir une filiere--</option>
+                <option>Microbiologeie</option>
+                <option>Biochimie</option>
+                <option>Informatique</option>
+                <option>Mathematique</option>
+                <option>physique</option>
+                <option>chimie</option>
+                <option>Genie civil</option>
+                <option>science biomedicales</option>
+            </select>
+
+            <label>Priorite 2 :</label>
+            <select name="filiere2">
+                <option value="">--choisir une filiere--</option>
+                <option>Microbiologie</option>
+                <option>Biochimie</option>
+                <option>Informatique</option>
+                <option>Mathematique</option>
+                <option>physique</option>
+                <option>chimie</option>
+                <option>Genie civil</option>
+                <option>science boimedicales</option>
+            </select>
+
+            <label>Priorite 3 :</label>
+            <select name="filiere3">
+                <option value="">--choisir une filiere--</option>
+                <option>Microbiologeie</option>
+                <option>Biochimie</option>
+                <option>Informatique</option>
+                <option>physique</option>
+                <option>chimie</option>
+                <option>Genie civil</option>
+                <option>science biomedicales</option>
+            </select>
+
+            <!--MESSAGE-->
+            <h3>Message (facultatif)</h3>
+            <textarea name="message" rows="5" placeholder="ajoutez un commentaire si necessaire..."></textarea>
+
+            <!--bouton envoyer-->
+            <button type="submit">envoyer la pre-inscription</button>
+        </form>
+
+    </main>
+</body>
+
+</html>
